@@ -1,20 +1,19 @@
-import { useState } from "react";
 import RecipeList from "../components/RecipeList";
-import RecipesArr from "../data/recipes.json";
+import CreateRecipeForm from "../components/CreateRecipeForm";
 
-function DashboardPage() {
-  const [recipes, setRecipes] = useState(RecipesArr);
-
-  const onDeleteRecipe = (id) => {
-    setRecipes(recipes.filter(recipe => recipe.id !== id));
-  };
-
+function DashboardPage({ recipes, onDeleteRecipe, onAddRecipe }) {
   return (
     <div className="dashboard">
-      <h1> My Recipe Book</h1>
+      <h1>My Recipe Book</h1>
       <p className="subtitle">{recipes.length} recipes saved</p>
+
       <RecipeList recipes={recipes} onDeleteRecipe={onDeleteRecipe} />
+
+      <hr className="section-divider" />
+
+      <CreateRecipeForm onAddRecipe={onAddRecipe} />
     </div>
-  )
+  );
 }
+
 export default DashboardPage;

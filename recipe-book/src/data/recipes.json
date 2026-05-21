@@ -1,19 +1,21 @@
 [
   {
     "id": "9e7f0d61-aa6b-418a-b56a-6418d19e6e1d",
-    "name": "Pizza",
+    "title": "Pizza",
     "calories": 400,
     "image": "https://i.imgur.com/eTmWoAN.png",
-    "servings": 1,
+    "servings": 2,
     "category": "Italian",
     "difficulty": "Medium",
     "prepTime": 20,
     "cookTime": 15,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["pizza dough", "tomato sauce", "mozzarella", "basil", "olive oil"],
+    "instructions": "1. Preheat oven to 220°C.\n2. Roll out the dough on a floured surface.\n3. Spread tomato sauce evenly.\n4. Top with mozzarella and basil.\n5. Bake for 12–15 minutes until golden."
   },
   {
     "id": "37e0b31d-63f4-4d42-9f4b-e9a0fc464d60",
-    "name": "Salad",
+    "title": "Salad",
     "calories": 150,
     "image": "https://i.imgur.com/DupGBz5.jpg",
     "servings": 1,
@@ -21,11 +23,13 @@
     "difficulty": "Easy",
     "prepTime": 10,
     "cookTime": 0,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["mixed greens", "cherry tomatoes", "cucumber", "olive oil", "lemon juice"],
+    "instructions": "1. Wash and dry all vegetables.\n2. Chop cucumber and halve tomatoes.\n3. Combine in a bowl with greens.\n4. Drizzle with olive oil and lemon juice.\n5. Toss and serve immediately."
   },
   {
     "id": "b5eb5b5f-41b8-4f1f-8844-7a1a56a17df7",
-    "name": "Sweet Potato",
+    "title": "Sweet Potato",
     "calories": 120,
     "image": "https://i.imgur.com/hGraGyR.jpg",
     "servings": 1,
@@ -33,47 +37,55 @@
     "difficulty": "Easy",
     "prepTime": 5,
     "cookTime": 40,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["1 large sweet potato", "olive oil", "salt", "pepper", "paprika"],
+    "instructions": "1. Preheat oven to 200°C.\n2. Scrub and pierce the potato.\n3. Rub with olive oil and season.\n4. Bake for 40 minutes until tender.\n5. Slice open and serve."
   },
   {
     "id": "6c0f6f33-8c50-403d-9d1c-6ac9d8b77f29",
-    "name": "Gnocchi",
+    "title": "Gnocchi",
     "calories": 500,
     "image": "https://i.imgur.com/93ekwW0.jpg",
-    "servings": 1,
+    "servings": 2,
     "category": "Italian",
     "difficulty": "Medium",
     "prepTime": 25,
     "cookTime": 10,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["500g gnocchi", "tomato sauce", "parmesan", "basil", "butter"],
+    "instructions": "1. Boil salted water.\n2. Cook gnocchi until they float (about 3 min).\n3. Meanwhile, warm tomato sauce in a pan.\n4. Drain gnocchi and toss with sauce.\n5. Finish with parmesan and basil."
   },
   {
     "id": "f4b4d2bc-ff12-4f3f-b3b3-19d2f1682401",
-    "name": "Pot Roast",
+    "title": "Pot Roast",
     "calories": 350,
     "image": "https://i.imgur.com/WCzJDWz.jpg",
-    "servings": 1,
+    "servings": 4,
     "category": "Main",
     "difficulty": "Hard",
     "prepTime": 20,
     "cookTime": 180,
-    "vegetarian": false
+    "vegetarian": false,
+    "ingredients": ["1kg beef chuck", "carrots", "potatoes", "onion", "beef broth", "garlic", "rosemary"],
+    "instructions": "1. Sear beef in hot oil until browned on all sides.\n2. Remove and sauté onion and garlic.\n3. Add broth, vegetables, and herbs.\n4. Return beef, cover, and cook on low heat for 3 hours.\n5. Rest 10 minutes before slicing."
   },
   {
     "id": "bf89c1db-5c5b-4262-9d1e-8a68f88c61d5",
-    "name": "Lasagna",
+    "title": "Lasagna",
     "calories": 750,
     "image": "https://i.imgur.com/ClxOafl.jpg",
-    "servings": 1,
+    "servings": 6,
     "category": "Italian",
     "difficulty": "Hard",
     "prepTime": 30,
     "cookTime": 60,
-    "vegetarian": false
+    "vegetarian": false,
+    "ingredients": ["lasagna sheets", "minced beef", "tomato sauce", "béchamel", "mozzarella", "parmesan"],
+    "instructions": "1. Brown the minced beef and mix with tomato sauce.\n2. Layer lasagna sheets, meat sauce, and béchamel.\n3. Repeat layers, finishing with béchamel and cheese.\n4. Bake at 180°C for 60 minutes.\n5. Rest 15 minutes before cutting."
   },
   {
     "id": "bca9beec-43d3-48b1-9b57-793a8a8c3520",
-    "name": "Hamburger",
+    "title": "Hamburger",
     "calories": 400,
     "image": "https://i.imgur.com/LoG39wK.jpg",
     "servings": 1,
@@ -81,23 +93,27 @@
     "difficulty": "Easy",
     "prepTime": 10,
     "cookTime": 10,
-    "vegetarian": false
+    "vegetarian": false,
+    "ingredients": ["burger bun", "beef patty", "lettuce", "tomato", "cheese", "ketchup", "mustard"],
+    "instructions": "1. Season and shape the beef patty.\n2. Cook on a hot grill for 4–5 min per side.\n3. Toast the bun.\n4. Assemble with lettuce, tomato, cheese, and condiments.\n5. Serve immediately."
   },
   {
     "id": "b777a69a-7f1c-41e8-8a4c-1d0e9e4cace8",
-    "name": "Pad Thai",
+    "title": "Pad Thai",
     "calories": 475,
     "image": "https://i.imgur.com/5ktcSzF.jpg",
-    "servings": 1,
+    "servings": 2,
     "category": "Thai",
     "difficulty": "Medium",
     "prepTime": 20,
     "cookTime": 15,
-    "vegetarian": false
+    "vegetarian": false,
+    "ingredients": ["rice noodles", "shrimp", "eggs", "bean sprouts", "green onion", "peanuts", "pad thai sauce"],
+    "instructions": "1. Soak noodles in warm water for 30 min, then drain.\n2. Stir-fry shrimp in hot oil.\n3. Push aside, scramble eggs in the pan.\n4. Add noodles and sauce, toss together.\n5. Top with bean sprouts, green onion, and peanuts."
   },
   {
     "id": "d087343e-9a92-48c7-8b27-43e37491b6f5",
-    "name": "Almonds",
+    "title": "Almonds",
     "calories": 75,
     "image": "https://i.imgur.com/JRp4Ksx.jpg",
     "servings": 1,
@@ -105,23 +121,27 @@
     "difficulty": "Easy",
     "prepTime": 1,
     "cookTime": 0,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["30g raw almonds"],
+    "instructions": "1. Measure out a handful of almonds (about 30g).\n2. Optionally toast in a dry pan for 3 minutes.\n3. Serve as a snack."
   },
   {
     "id": "e1f87a2e-60b3-4a3f-bb48-20a396a9a94f",
-    "name": "Sarma",
+    "title": "Sarma",
     "calories": 200,
     "image": "https://i.imgur.com/yOlf4Fj.jpg",
-    "servings": 1,
+    "servings": 4,
     "category": "Balkan",
     "difficulty": "Hard",
     "prepTime": 45,
     "cookTime": 120,
-    "vegetarian": false
+    "vegetarian": false,
+    "ingredients": ["sauerkraut leaves", "minced meat", "rice", "onion", "paprika", "bay leaves"],
+    "instructions": "1. Mix minced meat, rice, onion, and spices.\n2. Place a spoonful of filling on each sauerkraut leaf and roll up.\n3. Layer rolls in a pot with remaining sauerkraut.\n4. Cover with water and simmer on low for 2 hours.\n5. Serve hot with sour cream."
   },
   {
     "id": "0ce7e4d4-1c8a-4e9f-98df-1ecb1e7b8a0b",
-    "name": "Bacon",
+    "title": "Bacon",
     "calories": 175,
     "image": "https://i.imgur.com/7GlqDsG.jpg",
     "servings": 1,
@@ -129,11 +149,13 @@
     "difficulty": "Easy",
     "prepTime": 2,
     "cookTime": 8,
-    "vegetarian": false
+    "vegetarian": false,
+    "ingredients": ["4 strips bacon"],
+    "instructions": "1. Place bacon strips in a cold pan.\n2. Cook over medium heat for 4 minutes.\n3. Flip and cook another 4 minutes until crispy.\n4. Drain on paper towels.\n5. Serve immediately."
   },
   {
     "id": "bbfd30fd-cd75-4e3b-8fc8-3d3fd62a3c39",
-    "name": "Hot Dog",
+    "title": "Hot Dog",
     "calories": 275,
     "image": "https://i.imgur.com/QqVHdRu.jpg",
     "servings": 1,
@@ -141,35 +163,41 @@
     "difficulty": "Easy",
     "prepTime": 5,
     "cookTime": 10,
-    "vegetarian": false
+    "vegetarian": false,
+    "ingredients": ["hot dog sausage", "hot dog bun", "ketchup", "mustard", "onion"],
+    "instructions": "1. Grill or boil the sausage for 5–7 minutes.\n2. Warm the bun.\n3. Place sausage in bun.\n4. Top with ketchup, mustard, and onion.\n5. Serve immediately."
   },
   {
     "id": "1c6d5b5f-4e72-4136-8c6c-9cf3e3d16a65",
-    "name": "Chocolate Cake",
+    "title": "Chocolate Cake",
     "calories": 490,
     "image": "https://i.imgur.com/yrgzA9x.jpg",
-    "servings": 1,
+    "servings": 8,
     "category": "Dessert",
     "difficulty": "Medium",
     "prepTime": 20,
     "cookTime": 35,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["200g flour", "200g sugar", "50g cocoa powder", "2 eggs", "200ml milk", "100g butter", "1 tsp baking powder"],
+    "instructions": "1. Preheat oven to 180°C and grease a tin.\n2. Mix dry ingredients in one bowl, wet in another.\n3. Combine and stir until smooth.\n4. Pour into tin and bake 35 minutes.\n5. Cool before removing from tin and frosting."
   },
   {
     "id": "07d9616d-7a63-457c-b8a7-58f6a70a67e3",
-    "name": "Wheat Bread",
+    "title": "Wheat Bread",
     "calories": 175,
     "image": "https://i.imgur.com/TsWzMfM.jpg",
-    "servings": 1,
+    "servings": 8,
     "category": "Bakery",
     "difficulty": "Medium",
     "prepTime": 15,
     "cookTime": 30,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["500g wheat flour", "7g yeast", "1 tsp salt", "1 tsp sugar", "300ml warm water", "2 tbsp olive oil"],
+    "instructions": "1. Mix yeast and sugar in warm water, rest 5 min.\n2. Combine flour and salt, add yeast mixture and oil.\n3. Knead for 10 minutes until smooth.\n4. Let rise 1 hour covered.\n5. Shape, place in tin, and bake at 200°C for 30 minutes."
   },
   {
     "id": "d7a8f0c1-0a34-4e3b-a2d3-3c3e3f11eb19",
-    "name": "Orange",
+    "title": "Orange",
     "calories": 85,
     "image": "https://i.imgur.com/abKGOcv.jpg",
     "servings": 1,
@@ -177,11 +205,13 @@
     "difficulty": "Easy",
     "prepTime": 1,
     "cookTime": 0,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["1 orange"],
+    "instructions": "1. Peel the orange.\n2. Separate into segments.\n3. Enjoy fresh."
   },
   {
     "id": "a8d111c4-50ef-4c61-8b16-17e84a86b2f4",
-    "name": "Banana",
+    "title": "Banana",
     "calories": 175,
     "image": "https://i.imgur.com/BMdJhu5.jpg",
     "servings": 1,
@@ -189,11 +219,13 @@
     "difficulty": "Easy",
     "prepTime": 1,
     "cookTime": 0,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["1 ripe banana"],
+    "instructions": "1. Peel the banana.\n2. Eat as-is or slice for serving.\n3. Best when the skin has a few brown spots."
   },
   {
     "id": "62d8a0bc-1b77-4389-9e7b-2e00cace6a2e",
-    "name": "Yogurt",
+    "title": "Yogurt",
     "calories": 125,
     "image": "https://i.imgur.com/URhdrAm.png",
     "servings": 1,
@@ -201,6 +233,8 @@
     "difficulty": "Easy",
     "prepTime": 1,
     "cookTime": 0,
-    "vegetarian": true
+    "vegetarian": true,
+    "ingredients": ["200g plain yogurt", "honey (optional)", "granola (optional)"],
+    "instructions": "1. Spoon yogurt into a bowl.\n2. Drizzle with honey if desired.\n3. Add granola for crunch.\n4. Serve immediately or refrigerate until ready."
   }
 ]

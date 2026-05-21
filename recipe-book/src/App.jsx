@@ -1,5 +1,5 @@
-// import { useState } from "react";
-import { Routes, Route } from "react-router"
+import { Routes, Route } from "react-router-dom";
+import { useState } from "react";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -13,12 +13,36 @@ import NotFoundPage from "./pages/NotFoundPage";
 import initialRecipes from "./data/recipes.json";
 
 import "./App.css";
-import { useState } from "react";
-
-
 
 function App() {
   const [recipes, setRecipes] = useState(initialRecipes);
+
+  function handleDeleteRecipe(idToDelete) {
+    const updatedRecipes = recipes.filter(function(recipe) {
+      return recipe.id !== idToDelete;
+    });
+    setRecipes(updatedRecipes);
+  }
+
+  function handleAddRecipe(newRecipeData) {
+    const newRecipe = {
+      ...newRecipeData,
+      id: String(Date.now()),
+    };
+    setRecipes([...recipes, newRecipe]);
+  }
+
+  function handleUpdateRecipe(updatedRecipe) {
+    const updatedList = recipes.map(function(recipe) {
+      if (recipe.id === updatedRecipe.id) {
+        return updatedRecipe;
+      } else {
+        return recipe;
+      }
+    });
+    setRecipes(updatedList);
+  }
+
   return (
     <div className="app-layout">
       <Navbar />
@@ -26,8 +50,26 @@ function App() {
         <Sidebar />
         <main className="content">
           <Routes>
-            <Route path="/" element={<DashboardPage recipes={recipes} onDeleteRecipe={handleDeleteRecipe} />} />
-            <Route path="/recipes/:id" element={<RecipeDetailsPage recipes={recipes} onDeleteRecipe={handleDeleteRecipe} />} />
+            <Route
+              path="/"
+              element={
+                <DashboardPage
+                  recipes={recipes}
+                  onDeleteRecipe={handleDeleteRecipe}
+                  onAddRecipe={handleAddRecipe}
+                />
+              }
+            />
+            <Route
+              path="/recipes/:id"
+              element={
+                <RecipeDetailsPage
+                  recipes={recipes}
+                  onDeleteRecipe={handleDeleteRecipe}
+                  onUpdateRecipe={handleUpdateRecipe}
+                />
+              }
+            />
             <Route path="/about" element={<AboutPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
@@ -36,15 +78,6 @@ function App() {
       <Footer />
     </div>
   );
-
-  
-
-  function handleDeleteRecipe(idToDelete) {
-    const updatedRecipes = recipes.filter(function(recipe) {
-      return recipe.id !== idToDelete;
-    });
-    setRecipes(updatedRecipes);
-  }
 }
 
 export default App;

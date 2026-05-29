@@ -16,12 +16,16 @@ import "./App.css";
 
 function App() {
   const [recipes, setRecipes] = useState(initialRecipes);
+  const [favoriteRecipeIds, setFavoriteRecipeIds] = useState([]);
 
   function handleDeleteRecipe(idToDelete) {
     const updatedRecipes = recipes.filter(function(recipe) {
       return recipe.id !== idToDelete;
     });
     setRecipes(updatedRecipes);
+    setFavoriteRecipeIds(favoriteRecipeIds.filter(function(id) {
+      return id !== idToDelete;
+    }));
   }
 
   function handleAddRecipe(newRecipeData) {
@@ -43,6 +47,16 @@ function App() {
     setRecipes(updatedList);
   }
 
+  function handleToggleFavorite(recipeId) {
+    if (favoriteRecipeIds.includes(recipeId)) {
+      setFavoriteRecipeIds(favoriteRecipeIds.filter(function(id) {
+        return id !== recipeId;
+      }));
+    } else {
+      setFavoriteRecipeIds([...favoriteRecipeIds, recipeId]);
+    }
+  }
+
   return (
     <div className="app-layout">
       <Navbar />
@@ -55,8 +69,9 @@ function App() {
               element={
                 <DashboardPage
                   recipes={recipes}
-                  onDeleteRecipe={handleDeleteRecipe}
                   onAddRecipe={handleAddRecipe}
+                  favoriteRecipeIds={favoriteRecipeIds}
+                  onToggleFavorite={handleToggleFavorite}
                 />
               }
             />

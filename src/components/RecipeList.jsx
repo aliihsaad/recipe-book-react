@@ -1,8 +1,8 @@
 import RecipeCard from "./RecipeCard";
 
-function RecipeList({ recipes, onDeleteRecipe}) {
+function RecipeList({ recipes, favoriteRecipeIds, onToggleFavorite, emptyMessage }) {
     if (recipes.length === 0) {
-        return <p className="empty-message">No recipes yet. Add one below! 👇</p>;
+        return <p className="empty-message">{emptyMessage}</p>;
     }
 
     return (
@@ -12,7 +12,8 @@ function RecipeList({ recipes, onDeleteRecipe}) {
                     <RecipeCard
                     key={recipe.id}
                     recipe={recipe}
-                    onDelete={onDeleteRecipe} />
+                    isFavorite={favoriteRecipeIds.includes(recipe.id)}
+                    onToggleFavorite={onToggleFavorite} />
                 );
             })}
         </div>

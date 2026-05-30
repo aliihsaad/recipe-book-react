@@ -18,7 +18,7 @@ function App() {
   const [recipes, setRecipes] = useState(initialRecipes);
 
   function handleDeleteRecipe(idToDelete) {
-    const updatedRecipes = recipes.filter(function(recipe) {
+    const updatedRecipes = recipes.filter(function (recipe) {
       return recipe.id !== idToDelete;
     });
     setRecipes(updatedRecipes);
@@ -33,7 +33,7 @@ function App() {
   }
 
   function handleUpdateRecipe(updatedRecipe) {
-    const updatedList = recipes.map(function(recipe) {
+    const updatedList = recipes.map(function (recipe) {
       if (recipe.id === updatedRecipe.id) {
         return updatedRecipe;
       } else {

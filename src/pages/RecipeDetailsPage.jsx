@@ -7,7 +7,7 @@ function RecipeDetailsPage({ recipes, onDeleteRecipe, onUpdateRecipe }) {
   const navigate = useNavigate();
   const [isEditing, setIsEditing] = useState(false);
 
-  const recipe = recipes.find(function(r) {
+  const recipe = recipes.find(function (r) {
     return String(r.id) === id;
   });
 
@@ -37,13 +37,17 @@ function RecipeDetailsPage({ recipes, onDeleteRecipe, onUpdateRecipe }) {
 
   return (
     <div className="recipe-details">
-      <Link to="/" className="back-link">← Back to Dashboard</Link>
+      <Link to="/" className="back-link">
+        ← Back to Dashboard
+      </Link>
 
       <img src={recipe.image} alt={recipe.title} className="details-img" />
 
       <div className="details-header">
         <h1>{recipe.title}</h1>
-        {recipe.vegetarian && <span className="vegetarian-badge">🌿 Vegetarian</span>}
+        {recipe.vegetarian && (
+          <span className="vegetarian-badge">🌿 Vegetarian</span>
+        )}
       </div>
 
       <div className="details-meta">
@@ -56,7 +60,7 @@ function RecipeDetailsPage({ recipes, onDeleteRecipe, onUpdateRecipe }) {
 
       <h2>Ingredients</h2>
       <ul className="ingredients-list">
-        {recipe.ingredients.map(function(ingredient, index) {
+        {recipe.ingredients.map(function (ingredient, index) {
           return <li key={index}>{ingredient}</li>;
         })}
       </ul>

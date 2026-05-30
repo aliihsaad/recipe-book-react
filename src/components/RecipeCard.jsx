@@ -5,7 +5,11 @@ function RecipeCard({ recipe, isFavorite, onToggleFavorite }) {
   return (
     <div className="recipe-card">
       <Link to={`/recipes/${recipe.id}`} className="recipe-card-link">
-        <img src={recipe.image} alt={recipe.title} className="recipe-card-img" />
+        <img
+          src={recipe.image}
+          alt={recipe.title}
+          className="recipe-card-img"
+        />
 
         <div className="recipe-card-body">
           <h3 className="recipe-card-title">{recipe.title}</h3>

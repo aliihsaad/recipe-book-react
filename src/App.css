@@ -1,11 +1,10 @@
 * {
   margin: 0;
   padding: 0;
-  
 }
 
 body {
-  font-family: 'Segoe UI', Roboto, sans-serif;
+  font-family: "Segoe UI", Roboto, sans-serif;
   background-color: #f7f3ee;
   color: #333;
 }
@@ -71,9 +70,13 @@ body {
   margin-bottom: 16px;
 }
 
-.sidebar ul { list-style: none; }
+.sidebar ul {
+  list-style: none;
+}
 
-.sidebar li { margin-bottom: 10px; }
+.sidebar li {
+  margin-bottom: 10px;
+}
 
 .sidebar a {
   text-decoration: none;
@@ -98,11 +101,20 @@ body {
   font-size: 14px;
 }
 
-.footer a { color: #e63946; text-decoration: none; }
+.footer a {
+  color: #e63946;
+  text-decoration: none;
+}
 
 /* DASHBOARD */
-.dashboard h1 { font-size: 28px; margin-bottom: 4px; }
-.subtitle { color: #888; margin-bottom: 24px; }
+.dashboard h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+.subtitle {
+  color: #888;
+  margin-bottom: 24px;
+}
 
 .search-bar {
   margin-bottom: 20px;
@@ -133,9 +145,9 @@ body {
 /* RECIPE CARD */
 .recipe-card {
   background: white;
-  border-radius: 10px;
+  border-radius: 6px;
   overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   transition: transform 0.2s;
 }
 
@@ -145,14 +157,35 @@ body {
   text-decoration: none;
 }
 
-.recipe-card:hover { transform: translateY(-3px); }
+.recipe-card:hover {
+  transform: translateY(-3px);
+}
 
-.recipe-card-img { width: 100%; height: 160px; object-fit: cover; }
-.recipe-card-body { padding: 14px; }
-.recipe-card-title { font-size: 17px; margin-bottom: 6px; }
-.recipe-card-title a { text-decoration: none; color: #333; }
-.recipe-card-title a:hover { color: #e63946; }
-.recipe-card-meta { font-size: 13px; color: #888; margin-bottom: 8px; }
+.recipe-card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.recipe-card-body {
+  padding: 14px;
+  height: 90px;
+}
+.recipe-card-title {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+.recipe-card-title a {
+  text-decoration: none;
+  color: #333;
+}
+.recipe-card-title a:hover {
+  color: #e63946;
+}
+.recipe-card-meta {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 8px;
+}
 
 .vegetarian-badge {
   display: inline-block;
@@ -161,26 +194,33 @@ body {
   font-size: 12px;
   padding: 2px 8px;
   border-radius: 12px;
-  margin-bottom: 10px;
 }
 
-.empty-message { color: #888; font-size: 16px; padding: 20px 0; }
+.empty-message {
+  color: #888;
+  font-size: 16px;
+  padding: 20px 0;
+}
 
 /* BUTTONS */
 .btn-delete {
   background-color: #e63946;
   color: white;
   border: none;
-  padding: 7px 14px;
+  padding: 9px 18px;
   border-radius: 6px;
   cursor: pointer;
   font-size: 13px;
-  margin-top: 8px;
+  margin-top: 0 10px 0 0;
 }
-.btn-delete:hover { background-color: #c1121f; } 
+.btn-delete:hover {
+  background-color: #c1121f;
+}
 
 /* RECIPE DETAILS */
-.recipe-details { max-width: 720px; }
+.recipe-details {
+  max-width: 720px;
+}
 .back-link {
   display: inline-block;
   color: #457b9d;
@@ -201,7 +241,9 @@ body {
   gap: 14px;
   margin-bottom: 14px;
 }
-.details-header h1 { font-size: 28px; }
+.details-header h1 {
+  font-size: 28px;
+}
 .details-meta {
   display: flex;
   flex-wrap: wrap;
@@ -213,15 +255,24 @@ body {
   padding: 12px 16px;
   border-radius: 8px;
 }
-.ingredients-list { padding-left: 20px; margin-bottom: 24px; }
-.ingredients-list li { margin-bottom: 6px; }
+.ingredients-list {
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+.ingredients-list li {
+  margin-bottom: 6px;
+}
 .instructions {
   line-height: 1.7;
   white-space: pre-line;
   margin-bottom: 28px;
   color: #444;
 }
-.details-actions { display: flex; gap: 12px; margin-top: 8px; }
+.details-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
 
 /* DIVIDER */
 .section-divider {
@@ -231,8 +282,13 @@ body {
 }
 
 /* FORM */
-.recipe-form { max-width: 600px; }
-.recipe-form h2 { margin-bottom: 20px; font-size: 22px; }
+.recipe-form {
+  max-width: 600px;
+}
+.recipe-form h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
 .recipe-form label {
   display: flex;
   flex-direction: column;
@@ -257,9 +313,20 @@ body {
   outline: none;
   border-color: #2a9d8f;
 }
-.checkbox-label { flex-direction: row !important; align-items: center; gap: 10px; }
-.checkbox-label input { width: 18px; height: 18px; margin: 0; }
-.form-buttons { display: flex; gap: 12px; }
+.checkbox-label {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 10px;
+}
+.checkbox-label input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+.form-buttons {
+  display: flex;
+  gap: 12px;
+}
 
 /* SUBMIT & EDIT BUTTONS */
 .btn-submit {
@@ -272,7 +339,9 @@ body {
   font-size: 15px;
   margin-top: 12px;
 }
-.btn-submit:hover { background-color: #21867a; }
+.btn-submit:hover {
+  background-color: #21867a;
+}
 
 .btn-cancel {
   background-color: #aaa;
@@ -295,7 +364,9 @@ body {
   font-size: 14px;
   margin-right: 10px;
 }
-.btn-edit:hover { background-color: #1d3557; }
+.btn-edit:hover {
+  background-color: #1d3557;
+}
 
 .recipe-card {
   position: relative;
